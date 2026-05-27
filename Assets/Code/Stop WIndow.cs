@@ -7,7 +7,7 @@ public class StopWIndow : MonoBehaviour
     GameObject pannel;
     GameObject StopPannel;
 
-    // Start is called before the first frame update
+    // Start is called before the first frame updatej
    
     void stop(bool on)
     {
